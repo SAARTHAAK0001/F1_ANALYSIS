@@ -1,4 +1,4 @@
-# 🏎️ GRIDiQ — F1 Analytics & Predictive Intelligence Platform
+# 🏎️ F1 Analytics & Predictive Intelligence Platform
 
 An end-to-end Formula 1 analytics and predictive intelligence platform that combines historical race data, machine learning, interactive predictions, scenario simulation, and MLOps practices.
 

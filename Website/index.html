@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>F1 Predictive Intelligence</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><div class="brand"><span class="mark">F1</span><div><strong>GRID<span>IQ</span></strong><small>RACE PREDICTION & ANALYTICS</small></div></div><div class="status"><i id="statusDot"></i><span id="apiStatus">Checking API…</span></div></header>
+<main>
+<section class="hero"><div class="eyebrow">PREDICTIVE INTELLIGENCE PLATFORM · 01</div><h1>Predict the race.<br><em>Explore the possibilities.</em></h1><p>Evaluate a driver's points potential and compare hypothetical race conditions using your trained machine-learning models.</p></section>
+<div class="tabs"><button class="tab active" data-tab="predict">01 / Driver prediction</button><button class="tab" data-tab="simulate">02 / Scenario simulator</button><a class="tab tab-link" href="analytics.html">03 / Historical analytics ↗</a></div>
+<section id="predictPanel" class="panel active">
+<div class="section-head"><div><div class="eyebrow">SINGLE DRIVER</div><h2>Race input parameters</h2></div><span class="tag">PRE-RACE MODEL</span></div>
+<form id="predictForm" class="form-grid">
+<label>Grid position<input name="grid_position" type="number" min="1" max="30" value="3" required></label>
+<label>Qualifying gap to pole (sec)<input name="quali_gap_to_pole_sec" type="number" step="0.001" min="0" value="0.25" required></label>
+<label>Driver age<input name="driver_age" type="number" min="16" max="60" value="27" required></label>
+<label>Air temperature (°C)<input name="air_temp_c" type="number" step="0.1" value="24" required></label>
+<label>Track temperature (°C)<input name="track_temp_c" type="number" step="0.1" value="32" required></label>
+<label>Track length (km)<input name="track_length_km" type="number" step="0.001" min="1" value="5.4" required></label>
+<label>Constructor tier<select name="constructor_tier"><option>Top</option><option>Midfield</option><option>Backmarker</option></select></label>
+<label>Circuit type<select name="circuit_type"><option>Technical</option><option>Street</option><option>High-Speed</option></select></label>
+<label>Weather<select name="weather"><option>Dry</option><option>Light Rain</option><option>Cloudy</option><option>Hot</option><option>Heavy Rain</option></select></label>
+<label>Planned starting tyre<select name="primary_tire"><option>Medium</option><option>Soft</option><option>Hard</option><option>Intermediate</option><option>Wet</option></select></label>
+<div class="form-actions"><button class="primary" type="submit">Generate prediction <span>↗</span></button><span id="predictMessage" class="message"></span></div>
+</form>
+<div id="predictionResult" class="result hidden"></div>
+</section>
+<section id="simulatePanel" class="panel">
+<div class="section-head"><div><div class="eyebrow">WHAT-IF ANALYSIS</div><h2>Compare race scenarios</h2></div><span class="tag">UP TO 3 SCENARIOS</span></div>
+<p class="hint">Set a baseline, then compare changes to starting position, weather or constructor tier.</p>
+<form id="simulateForm">
+<div class="subhead">Baseline driver</div>
+<div id="baselineFields" class="form-grid"></div>
+<div class="subhead scenario-title">Modified scenarios</div>
+<div id="scenarioCards" class="scenario-grid"></div>
+<div class="form-actions"><button class="primary" type="submit">Run scenario comparison <span>↗</span></button><span id="simulateMessage" class="message"></span></div>
+</form>
+<div id="simulationResult" class="result hidden"></div>
+</section>
+<footer><span>GRID<span class="accent">IQ</span> · F1 ANALYTICS</span><span>Model outputs are estimates, not race guarantees.</span></footer>
+</main>
+<script src="app.js"></script>
+</body></html>

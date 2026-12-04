@@ -1,0 +1,467 @@
+{
+  "source": "F1_PowerBI_Master_Dataset.csv",
+  "generated_from_rows": 25000,
+  "kpis": {
+    "entries": 25000,
+    "seasons": 26,
+    "drivers": 20,
+    "constructors": 10,
+    "points_finishes": 12154,
+    "dnfs": 4100,
+    "points_finish_rate": 48.62,
+    "dnf_rate": 16.4,
+    "total_points": 139598
+  },
+  "seasons": [
+    {
+      "season": 2000,
+      "entries": 951,
+      "dnf_rate": 18.3,
+      "points_finish_rate": 46.06,
+      "points_scored": 5129
+    },
+    {
+      "season": 2001,
+      "entries": 948,
+      "dnf_rate": 17.72,
+      "points_finish_rate": 48.52,
+      "points_scored": 5463
+    },
+    {
+      "season": 2002,
+      "entries": 932,
+      "dnf_rate": 16.95,
+      "points_finish_rate": 51.82,
+      "points_scored": 5737
+    },
+    {
+      "season": 2003,
+      "entries": 958,
+      "dnf_rate": 15.14,
+      "points_finish_rate": 52.09,
+      "points_scored": 5964
+    },
+    {
+      "season": 2004,
+      "entries": 929,
+      "dnf_rate": 15.07,
+      "points_finish_rate": 48.98,
+      "points_scored": 5379
+    },
+    {
+      "season": 2005,
+      "entries": 922,
+      "dnf_rate": 15.4,
+      "points_finish_rate": 47.72,
+      "points_scored": 4843
+    },
+    {
+      "season": 2006,
+      "entries": 942,
+      "dnf_rate": 17.52,
+      "points_finish_rate": 48.41,
+      "points_scored": 5171
+    },
+    {
+      "season": 2007,
+      "entries": 954,
+      "dnf_rate": 15.93,
+      "points_finish_rate": 48.85,
+      "points_scored": 5556
+    },
+    {
+      "season": 2008,
+      "entries": 925,
+      "dnf_rate": 15.35,
+      "points_finish_rate": 49.41,
+      "points_scored": 5207
+    },
+    {
+      "season": 2009,
+      "entries": 952,
+      "dnf_rate": 17.96,
+      "points_finish_rate": 44.96,
+      "points_scored": 4824
+    },
+    {
+      "season": 2010,
+      "entries": 868,
+      "dnf_rate": 15.44,
+      "points_finish_rate": 47.81,
+      "points_scored": 4860
+    },
+    {
+      "season": 2011,
+      "entries": 948,
+      "dnf_rate": 16.88,
+      "points_finish_rate": 47.05,
+      "points_scored": 5251
+    },
+    {
+      "season": 2012,
+      "entries": 1024,
+      "dnf_rate": 17.29,
+      "points_finish_rate": 49.71,
+      "points_scored": 5566
+    },
+    {
+      "season": 2013,
+      "entries": 916,
+      "dnf_rate": 16.7,
+      "points_finish_rate": 47.71,
+      "points_scored": 4888
+    },
+    {
+      "season": 2014,
+      "entries": 1034,
+      "dnf_rate": 16.73,
+      "points_finish_rate": 48.55,
+      "points_scored": 5705
+    },
+    {
+      "season": 2015,
+      "entries": 1001,
+      "dnf_rate": 16.88,
+      "points_finish_rate": 47.85,
+      "points_scored": 5405
+    },
+    {
+      "season": 2016,
+      "entries": 1019,
+      "dnf_rate": 16.98,
+      "points_finish_rate": 50.74,
+      "points_scored": 5925
+    },
+    {
+      "season": 2017,
+      "entries": 959,
+      "dnf_rate": 14.91,
+      "points_finish_rate": 47.97,
+      "points_scored": 5514
+    },
+    {
+      "season": 2018,
+      "entries": 980,
+      "dnf_rate": 14.49,
+      "points_finish_rate": 51.53,
+      "points_scored": 5703
+    },
+    {
+      "season": 2019,
+      "entries": 942,
+      "dnf_rate": 15.39,
+      "points_finish_rate": 47.98,
+      "points_scored": 5081
+    },
+    {
+      "season": 2020,
+      "entries": 967,
+      "dnf_rate": 17.37,
+      "points_finish_rate": 45.6,
+      "points_scored": 5092
+    },
+    {
+      "season": 2021,
+      "entries": 1007,
+      "dnf_rate": 16.19,
+      "points_finish_rate": 49.16,
+      "points_scored": 5466
+    },
+    {
+      "season": 2022,
+      "entries": 996,
+      "dnf_rate": 17.77,
+      "points_finish_rate": 47.99,
+      "points_scored": 5453
+    },
+    {
+      "season": 2023,
+      "entries": 950,
+      "dnf_rate": 15.26,
+      "points_finish_rate": 50.74,
+      "points_scored": 5681
+    },
+    {
+      "season": 2024,
+      "entries": 950,
+      "dnf_rate": 16.0,
+      "points_finish_rate": 49.37,
+      "points_scored": 5411
+    },
+    {
+      "season": 2025,
+      "entries": 1026,
+      "dnf_rate": 16.47,
+      "points_finish_rate": 47.27,
+      "points_scored": 5324
+    }
+  ],
+  "drivers": [
+    {
+      "name": "Valtteri Bottas",
+      "entries": 1293,
+      "points": 7840,
+      "podiums": 258,
+      "dnfs": 212
+    },
+    {
+      "name": "Max Verstappen",
+      "entries": 1259,
+      "points": 7593,
+      "podiums": 246,
+      "dnfs": 188
+    },
+    {
+      "name": "Charles Leclerc",
+      "entries": 1276,
+      "points": 7467,
+      "podiums": 245,
+      "dnfs": 207
+    },
+    {
+      "name": "Michael Schumacher",
+      "entries": 1266,
+      "points": 7327,
+      "podiums": 219,
+      "dnfs": 191
+    },
+    {
+      "name": "Jenson Button",
+      "entries": 1279,
+      "points": 7220,
+      "podiums": 232,
+      "dnfs": 215
+    },
+    {
+      "name": "Sebastian Vettel",
+      "entries": 1200,
+      "points": 7210,
+      "podiums": 234,
+      "dnfs": 190
+    },
+    {
+      "name": "Fernando Alonso",
+      "entries": 1292,
+      "points": 7062,
+      "podiums": 213,
+      "dnfs": 223
+    },
+    {
+      "name": "Kimi Raikkonen",
+      "entries": 1250,
+      "points": 7053,
+      "podiums": 208,
+      "dnfs": 200
+    },
+    {
+      "name": "Daniel Ricciardo",
+      "entries": 1253,
+      "points": 7011,
+      "podiums": 231,
+      "dnfs": 216
+    },
+    {
+      "name": "Lando Norris",
+      "entries": 1243,
+      "points": 6938,
+      "podiums": 208,
+      "dnfs": 186
+    }
+  ],
+  "constructors": [
+    {
+      "name": "Mercedes",
+      "entries": 2547,
+      "points": 32071,
+      "podiums": 1094,
+      "dnfs": 178
+    },
+    {
+      "name": "Red Bull Racing",
+      "entries": 2503,
+      "points": 30110,
+      "podiums": 1015,
+      "dnfs": 228
+    },
+    {
+      "name": "Ferrari",
+      "entries": 2494,
+      "points": 28968,
+      "podiums": 1002,
+      "dnfs": 302
+    },
+    {
+      "name": "McLaren",
+      "entries": 2408,
+      "points": 28440,
+      "podiums": 969,
+      "dnfs": 289
+    },
+    {
+      "name": "AlphaTauri / RB",
+      "entries": 2529,
+      "points": 6440,
+      "podiums": 105,
+      "dnfs": 470
+    },
+    {
+      "name": "Aston Martin",
+      "entries": 2529,
+      "points": 6196,
+      "podiums": 88,
+      "dnfs": 403
+    },
+    {
+      "name": "Alpine",
+      "entries": 2483,
+      "points": 5985,
+      "podiums": 78,
+      "dnfs": 473
+    },
+    {
+      "name": "Haas F1 Team",
+      "entries": 2472,
+      "points": 529,
+      "podiums": 2,
+      "dnfs": 581
+    },
+    {
+      "name": "Williams",
+      "entries": 2549,
+      "points": 453,
+      "podiums": 0,
+      "dnfs": 575
+    },
+    {
+      "name": "Sauber / Alfa Romeo",
+      "entries": 2486,
+      "points": 406,
+      "podiums": 2,
+      "dnfs": 601
+    }
+  ],
+  "circuits": [
+    {
+      "name": "Interlagos",
+      "entries": 1726,
+      "dnf_rate": 18.13,
+      "points_finish_rate": 47.51
+    },
+    {
+      "name": "Bahrain",
+      "entries": 1718,
+      "dnf_rate": 17.05,
+      "points_finish_rate": 47.61
+    },
+    {
+      "name": "Austin",
+      "entries": 1716,
+      "dnf_rate": 15.33,
+      "points_finish_rate": 50.29
+    },
+    {
+      "name": "Marina Bay",
+      "entries": 1705,
+      "dnf_rate": 16.42,
+      "points_finish_rate": 47.74
+    },
+    {
+      "name": "Zandvoort",
+      "entries": 1688,
+      "dnf_rate": 17.3,
+      "points_finish_rate": 47.51
+    },
+    {
+      "name": "Suzuka",
+      "entries": 1684,
+      "dnf_rate": 16.21,
+      "points_finish_rate": 48.1
+    },
+    {
+      "name": "Melbourne",
+      "entries": 1680,
+      "dnf_rate": 15.89,
+      "points_finish_rate": 49.46
+    },
+    {
+      "name": "Monaco",
+      "entries": 1668,
+      "dnf_rate": 17.99,
+      "points_finish_rate": 46.4
+    },
+    {
+      "name": "Silverstone",
+      "entries": 1664,
+      "dnf_rate": 16.29,
+      "points_finish_rate": 48.5
+    },
+    {
+      "name": "Spa-Francorchamps",
+      "entries": 1659,
+      "dnf_rate": 15.43,
+      "points_finish_rate": 50.21
+    },
+    {
+      "name": "Monza",
+      "entries": 1625,
+      "dnf_rate": 15.75,
+      "points_finish_rate": 47.63
+    },
+    {
+      "name": "Spielberg",
+      "entries": 1624,
+      "dnf_rate": 15.89,
+      "points_finish_rate": 50.68
+    },
+    {
+      "name": "Montreal",
+      "entries": 1618,
+      "dnf_rate": 15.95,
+      "points_finish_rate": 46.42
+    },
+    {
+      "name": "Jeddah",
+      "entries": 1616,
+      "dnf_rate": 15.1,
+      "points_finish_rate": 50.31
+    },
+    {
+      "name": "Baku",
+      "entries": 1609,
+      "dnf_rate": 17.15,
+      "points_finish_rate": 51.03
+    }
+  ],
+  "weather": [
+    {
+      "name": "Dry",
+      "entries": 16299,
+      "dnf_rate": 14.9,
+      "points_finish_rate": 49.47
+    },
+    {
+      "name": "Light Rain",
+      "entries": 2979,
+      "dnf_rate": 19.64,
+      "points_finish_rate": 46.79
+    },
+    {
+      "name": "Cloudy",
+      "entries": 2496,
+      "dnf_rate": 16.23,
+      "points_finish_rate": 48.6
+    },
+    {
+      "name": "Hot",
+      "entries": 1948,
+      "dnf_rate": 17.56,
+      "points_finish_rate": 49.02
+    },
+    {
+      "name": "Heavy Rain",
+      "entries": 1278,
+      "dnf_rate": 26.53,
+      "points_finish_rate": 41.39
+    }
+  ]
+}

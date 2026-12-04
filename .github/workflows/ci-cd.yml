@@ -1,0 +1,74 @@
+name: GRIDiQ API CI/CD
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
+
+      - name: Check Python syntax
+        run: |
+          python -m compileall -q Src
+
+      - name: Verify required runtime files
+        run: |
+          test -f Src/api.py
+          test -f Src/simulator.py
+          test -f Models/points_finish_classifier.joblib
+          test -f Models/finish_position_regressor.joblib
+          test -f requirements-docker.txt
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build API container
+        run: docker build -t gridiq-f1-api:ci .
+
+      - name: Start API container
+        run: |
+          docker run -d --name gridiq-api-ci -p 8000:8000 gridiq-f1-api:ci
+
+      - name: Wait for API health check
+        run: |
+          for attempt in $(seq 1 30); do
+            if curl --fail http://127.0.0.1:8000/health; then
+              exit 0
+            fi
+            sleep 2
+          done
+          docker logs gridiq-api-ci
+          exit 1
+
+      - name: Test prediction endpoint
+        run: |
+          curl --fail -X POST http://127.0.0.1:8000/predict \
+            -H "Content-Type: application/json" \
+            -d '{
+              "grid_position": 3,
+              "quali_gap_to_pole_sec": 0.25,
+              "driver_age": 27,
+              "air_temp_c": 24,
+              "track_temp_c": 32,
+              "track_length_km": 5.4,
+              "constructor_tier": "Top",
+              "circuit_type": "Permanent",
+              "weather": "Dry",
+              "primary_tire": "Medium"
+            }'    
+
+      - name: Stop API container
+        if: always()
+        run: docker rm -f gridiq-api-ci || true

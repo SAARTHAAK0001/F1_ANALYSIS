@@ -1,0 +1,37 @@
+F1 PREDICTION API - SETUP
+
+1. Put api.py inside your existing Src folder.
+2. Keep the trained model files in the existing Models folder:
+   Models/points_finish_classifier.joblib
+   Models/finish_position_regressor.joblib
+3. Open a terminal in the PROJECT ROOT (the folder containing Data, Models, Notebooks, Reports, Src).
+4. Install dependencies:
+   python -m pip install fastapi "uvicorn[standard]" pandas scikit-learn joblib
+5. Start the API:
+   python -m uvicorn Src.api:app --reload
+6. Open this in your browser:
+   http://127.0.0.1:8000/docs
+7. Check GET /health first. Both model-loaded values should be true.
+8. Use POST /predict with the sample JSON below.
+
+SAMPLE POST /predict JSON
+{
+  "grid_position": 1,
+  "quali_gap_to_pole_sec": 0.0,
+  "driver_age": 27,
+  "air_temp_c": 24,
+  "track_temp_c": 32,
+  "track_length_km": 5.4,
+  "constructor_tier": "Top",
+  "circuit_type": "Permanent",
+  "weather": "Dry",
+  "primary_tire": "Medium"
+}
+
+IMPORTANT DATA NOTE
+The model was trained using columns named weather, air_temp_c, track_temp_c and primary_tire.
+For the pre-race product narrative, enter forecast/estimated weather and temperatures and the
+planned starting tyre compound. The API cannot determine whether historical source values were
+actually recorded before or during the race. If they were in-race measurements, this API's
+pre-race performance claims must be revisited and the model retrained without those columns or
+with genuine pre-race data.

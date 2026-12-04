@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GRIDiQ · Historical Analytics</title>
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="analytics.css">
+</head>
+<body>
+<header class="topbar"><a class="brand brand-link" href="index.html"><span class="mark">F1</span><div><strong>GRID<span>IQ</span></strong><small>RACE PREDICTION & ANALYTICS</small></div></a><div class="status"><i class="ok"></i><span>HISTORICAL DATA LOADED</span></div></header>
+<main>
+<section class="hero"><div class="eyebrow">HISTORICAL INTELLIGENCE · 03</div><h1>Understand the<br><em>story behind the stats.</em></h1><p>Explore season trends, driver and constructor performance, circuit patterns and race outcomes from the project's master dataset.</p><div class="source-note">SOURCE: F1_PowerBI_Master_Dataset.csv · 2000–2025</div></section>
+<div class="analytics-nav"><a href="index.html">← Back to prediction platform</a><span>HISTORICAL ANALYTICS</span></div>
+<section class="filter-strip">
+ <div><div class="eyebrow">TIME WINDOW</div><strong>Season range</strong><small>Filters season trends and season-based summary cards.</small></div>
+ <label>From season<select id="seasonFrom"></select></label><label>To season<select id="seasonTo"></select></label>
+ <button id="resetFilter" class="filter-reset" type="button">Reset range</button>
+ <span id="rangeLabel" class="range-label">2000–2025</span>
+</section>
+<section class="kpi-grid" id="kpis"><div class="metric"><small>Loading dataset…</small><strong>—</strong></div></section>
+<section class="chart-grid">
+ <article class="panel chart-panel"><div class="section-head"><div><div class="eyebrow">SEASONAL TREND</div><h2>DNF rate by season</h2></div><span class="tag">%</span></div><div id="seasonChart" class="chart"></div><p class="chart-note">Share of driver-race records marked as DNF in each season.</p></article>
+ <article class="panel chart-panel"><div class="section-head"><div><div class="eyebrow">SEASONAL TREND</div><h2>Points-finish rate</h2></div><span class="tag">%</span></div><div id="pointsChart" class="chart"></div><p class="chart-note">Share of driver-race records with points_finish = 1.</p></article>
+</section>
+<section class="chart-grid">
+ <article class="panel chart-panel"><div class="section-head"><div><div class="eyebrow">SEASONAL TREND</div><h2>Total points by season</h2></div><span class="tag">DATASET POINTS</span></div><div id="totalPointsChart" class="chart"></div><p class="chart-note">Sum of the existing points_scored values in each season.</p></article>
+ <article class="panel chart-panel"><div class="section-head"><div><div class="eyebrow">SEASONAL VOLUME</div><h2>Driver-race entries</h2></div><span class="tag">RECORD COUNT</span></div><div id="entriesChart" class="chart"></div><p class="chart-note">Number of driver-race records represented in each season.</p></article>
+</section>
+<section class="chart-grid lower-grid">
+ <article class="panel"><div class="section-head"><div><div class="eyebrow">DRIVER PERFORMANCE · ALL SEASONS</div><h2>Top drivers by points</h2></div></div><div id="driverChart" class="horizontal-chart"></div><div id="driverTable"></div></article>
+ <article class="panel"><div class="section-head"><div><div class="eyebrow">TEAM PERFORMANCE · ALL SEASONS</div><h2>Constructor points</h2></div></div><div id="constructorChart" class="horizontal-chart"></div><div id="constructorTable"></div></article>
+</section>
+<section class="chart-grid lower-grid">
+ <article class="panel"><div class="section-head"><div><div class="eyebrow">CIRCUIT ANALYSIS · ALL SEASONS</div><h2>DNF rate by circuit</h2></div></div><div id="circuitChart" class="horizontal-chart"></div><p class="chart-note">Circuits ordered by the supplied dataset's DNF rate.</p></article>
+ <article class="panel"><div class="section-head"><div><div class="eyebrow">CONDITIONS · ALL SEASONS</div><h2>Outcomes by recorded weather</h2></div></div><div id="weatherChart" class="weather-chart"></div><div id="weatherTable"></div></article>
+</section>
+<div class="method-note"><strong>Methodology note</strong><p>These summaries describe the supplied curated dataset; they are not official FIA statistics. DNF rate and points-finish rate are calculated from the dataset's <code>is_dnf</code> and <code>points_finish</code> columns. Points totals use the dataset's existing <code>points_scored</code> values, so historical scoring rules are not recalculated here. The dataset contains imputed finishing positions for some DNF records; this page does not treat those imputed positions as actual classified finishes. Driver, constructor, circuit and weather breakdowns are full-period summaries; the season selector filters the season-based charts and KPIs only.</p></div>
+<footer><span>GRID<span class="accent">IQ</span> · F1 ANALYTICS</span><span>Historical summaries are descriptive, not causal.</span></footer>
+</main><script src="analytics.js"></script>
+</body></html>

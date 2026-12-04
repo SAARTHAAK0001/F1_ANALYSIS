@@ -1,0 +1,23 @@
+{
+  "numeric_features": [
+    "grid_position",
+    "quali_gap_to_pole_sec",
+    "driver_age",
+    "air_temp_c",
+    "track_temp_c",
+    "track_length_km"
+  ],
+  "categorical_features": [
+    "constructor_tier",
+    "circuit_type",
+    "weather",
+    "primary_tire"
+  ],
+  "excluded_post_race_or_full_dataset_features": [
+    "pit_stop_count",
+    "avg_pit_duration_sec",
+    "pit_efficiency_delta",
+    "driver_circuit_avg_points",
+    "constructor_dnf_rate"
+  ]
+}
